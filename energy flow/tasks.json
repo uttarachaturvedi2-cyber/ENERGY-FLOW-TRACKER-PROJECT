@@ -1,0 +1,14 @@
+{
+  "tasks": [
+    {
+      "id": 2,
+      "name": "fgyk",
+      "type": "creative",
+      "deadline": "2025-11-24",
+      "energy_required": 3,
+      "priority": "low",
+      "created": "2025-11-23"
+    }
+  ],
+  "next_id": 3
+}

@@ -1,0 +1,14 @@
+{
+  "completed": [
+    {
+      "id": 1,
+      "name": "study maths",
+      "type": "problem-solving",
+      "deadline": "2025-12-04",
+      "energy_required": 4,
+      "priority": "low",
+      "created": "2025-11-23",
+      "completed_at": "2025-11-23T13:14:32.440813"
+    }
+  ]
+}
