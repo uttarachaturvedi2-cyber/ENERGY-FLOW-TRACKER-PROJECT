@@ -4,7 +4,7 @@
 
 ---
 
-## 📋 PROJECT INFORMATION
+## PROJECT INFORMATION
 
 | Field | Details |
 |-------|---------|
